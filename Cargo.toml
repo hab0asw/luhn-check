@@ -1,0 +1,9 @@
+[package]
+name = "luhn-check"
+version = "0.1.0"
+edition = "2021"
+authors = ["hab0asw"]
+description = "Validate and generate Luhn check digits from the command line."
+license = "MIT"
+
+[dependencies]
