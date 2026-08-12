@@ -6,6 +6,11 @@ are ignored, so grouped card numbers work as typed.
 cargo run --quiet -- 7992739871 --check
 
 `--check` is the default mode; `--generate` appends the missing digit.
-Exit codes are 0 for a valid number, 1 for an invalid one and 2 for bad input.
+
+| Exit | Meaning |
+| ---- | ------- |
+| 0 | number passes the checksum |
+| 1 | number fails the checksum |
+| 2 | unreadable input or bad usage |
 
 cargo test
